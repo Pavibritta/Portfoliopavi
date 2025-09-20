@@ -1,0 +1,88 @@
+.homecontainer {
+  min-height: 100vh;
+  padding: 60px 10%;
+  display: flex;
+  align-items: center;
+  /* Dark gradient background */
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f8fafc; /* light text */
+}
+
+.content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #f1f5f9; /* softer white */
+}
+
+.content h1 .highlight {
+  color: #38bdf8; /* sky blue accent */
+}
+
+.role {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #e2e8f0; /* light gray-blue */
+}
+
+.intro {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #cbd5e1; /* softer gray */
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #38bdf8; /* accent blue */
+  color: #0f172a; /* dark text */
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #0ea5e9; /* darker sky blue */
+  color: white;
+}
+
+.btn-outline {
+  border: 2px solid #38bdf8;
+  color: #38bdf8;
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+.imagediv {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.profile-img {
+  max-width: 300px;
+  width: 100%;
+  border-radius: 50%;
+  box-shadow: 0px 5px 25px rgba(56, 189, 248, 0.4); /* glowing blue shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 35px rgba(56, 189, 248, 0.6);
+}

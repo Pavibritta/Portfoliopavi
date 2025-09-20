@@ -1,0 +1,104 @@
+.contactcontainer {
+  min-height: 100vh;
+  padding: 60px 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.contactForm {
+  width: 100%;
+  max-width: 600px;
+  background: #1e293b;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(56, 189, 248, 0.3);
+}
+
+.contactForm h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #38bdf8;
+  margin-bottom: 30px;
+}
+
+.input-field {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.input-field input {
+  width: 100%;
+  max-width: 100%;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background: #0f172a;
+  color: #f8fafc;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.input-field input::placeholder {
+  color: #94a3b8;
+}
+
+.input-field input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+.input-message {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.input-message textarea {
+  width: 100%;
+  max-width: 100%;
+  padding: 15px 20px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  background: #0f172a;
+  color: #f8fafc;
+  outline: none;
+  font-size: 1rem;
+  resize: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.input-message textarea::placeholder {
+  color: #94a3b8;
+  text-align: start;
+}
+
+.input-message textarea:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 15px 0;
+  background: #38bdf8;
+  color: #0f172a;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(56, 189, 248, 0.4);
+}
+
+.btn-submit:hover {
+  background: #0ea5e9;
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(56, 189, 248, 0.6);
+}
